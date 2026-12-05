@@ -7,6 +7,8 @@
 // @match        *://user.qzone.qq.com/*
 // @match        *://*.qzone.qq.com/*
 // @grant        none
+// @downloadURL https://update.greasyfork.org/scripts/607958/QQ%E7%A9%BA%E9%97%B4%E8%87%AA%E5%8A%A8%E5%B1%95%E5%BC%80%E5%85%A8%E6%96%87%E4%B8%8E%E8%AF%84%E8%AE%BA.user.js
+// @updateURL https://update.greasyfork.org/scripts/607958/QQ%E7%A9%BA%E9%97%B4%E8%87%AA%E5%8A%A8%E5%B1%95%E5%BC%80%E5%85%A8%E6%96%87%E4%B8%8E%E8%AF%84%E8%AE%BA.meta.js
 // ==/UserScript==
 
 (function () {
